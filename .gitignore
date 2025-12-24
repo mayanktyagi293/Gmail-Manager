@@ -1,0 +1,13 @@
+# Environments
+.env
+venv/
+__pycache__/
+
+# Database
+processed_emails.db
+
+# Logs
+daily_report.txt
+
+# OS
+.DS_Store

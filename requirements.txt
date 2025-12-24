@@ -1,0 +1,4 @@
+imap-tools
+google-generativeai
+python-dotenv
+streamlit
